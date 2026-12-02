@@ -1,0 +1,8 @@
+# Notebook environment
+jupyter
+pandas
+numpy
+chromadb==1.5.9
+pypdf>=5
+ollama>=0.5
+python-dotenv
